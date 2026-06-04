@@ -1,0 +1,6 @@
+# Never commit real Codex auth/config or secrets
+auth.json
+config.toml
+.env
+.env.*
+*.local
